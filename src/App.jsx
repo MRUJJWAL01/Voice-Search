@@ -79,7 +79,7 @@ const App = () => {
       return;
     }
     if(command.includes("what is your name")){
-      const response = "Hello Sir I'm Friday, Your voice assistant created by Innovative shubham"
+      const response = "Hello Sir I'm Friday, Your voice assistant created by Innovative Ujjwal"
       speakText(response)
       setInformation(response)
       return
